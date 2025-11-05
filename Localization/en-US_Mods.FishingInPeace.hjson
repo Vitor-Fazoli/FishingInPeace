@@ -1,0 +1,18 @@
+Buffs: {
+	LazyDayBuff: {
+		DisplayName: Lazy Day
+		Description: Change to some fishing rod to receive Serenity
+	}
+
+	SerenityBuff: {
+		DisplayName: Serenity
+		Description: Extremely decreases enemy spawn rate
+	}
+}
+
+Items: {
+	SerenityPotion: {
+		DisplayName: Serenity Potion
+		Tooltip: Extremely decreases enemy spawn rate while you held an fishing rod
+	}
+}

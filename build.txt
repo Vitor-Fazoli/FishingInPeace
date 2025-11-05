@@ -1,0 +1,3 @@
+displayName = Fishing in Peace
+author = Oilmaker
+version = 1.0.1

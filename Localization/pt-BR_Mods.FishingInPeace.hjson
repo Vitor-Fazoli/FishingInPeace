@@ -1,0 +1,18 @@
+Buffs: {
+	LazyDayBuff: {
+		DisplayName: Dia de Preguiça
+		Description: Mude para uma vara de pescar para receber Serenidade
+	}
+
+	SerenityBuff: {
+		DisplayName: Serenidade
+		Description: Reduz drasticamente o aparecimento de inimigos
+	}
+}
+
+Items: {
+	SerenityPotion: {
+		DisplayName: Poção da Serenidade
+		Tooltip: Reduz drasticamente o aparecimento de inimigos enquanto você segura uma vara de pescar
+	}
+}
